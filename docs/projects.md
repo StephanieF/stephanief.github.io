@@ -117,11 +117,13 @@ From performance optimization to discoverability architecture, these projects sh
 Everything is open source; please fork the work or comment back; the best code is collaborative.
 
 ## 2027
+
 The empty glass is full of potential.
 
 ## 2026
 
 ### Atari 2600 Games
+
 It's nice to build something fun and simple.
 I loved the Atari 2600 games and wanted to recreate some classics. Built Using React/Node/Cloudflare Pages.
 
@@ -132,14 +134,17 @@ I loved the Atari 2600 games and wanted to recreate some classics. Built Using R
 [Play Blackjack](#)  [Repo](https://github.com/StephanieF/Blackjack)
 
 ### Local Lore - In progress
+
 A local LLM-driven documentation engine focusing on privacy and domain specific information.
 
 ### Lector - In progress
+
 AI-powered ePub reader for Linux with intelligent pronunciation of technical terms, mathematical notation, and domain-specific vocabulary.
 
 ### Arbor - In progress
 
 ### Heat Lens - In progress
+
 AI-powered heatmap and clickmap analytics tool. Integrates with Google Analytics to visualize user behavior through intelligent interaction tracking.
 
 ## 2025
@@ -169,7 +174,8 @@ Built in VuePress with a smattering of plugins. I've not yet had time to figure 
 ## 2022
 
 ### VSCode - PHP
-As an ubuntu user, getting a PHP executable file set up in a way where my VSCode, Terminus ans other applications could find it, without having to maintain a full php install on my machines was a bit of a hassle.
+
+As an linux user, getting a PHP executable file set up in a way where my VSCode, Terminus ans other applications could find it, without having to maintain a full php install on my machines was a bit of a hassle.
 
 I've created a docker image, with instructions on how to set up and remove a container and use it as a local executable.
 [VSCode - PHP](https://github.com/StephanieF/vscode-php)
