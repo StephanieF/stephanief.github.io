@@ -1,4 +1,4 @@
-//#region node_modules/@vuepress/shared/dist/index.js
+// node_modules/@vuepress/shared/dist/index.js
 /**
 * Determine a link has protocol or not
 */
@@ -160,5 +160,4 @@ var isPlainObject = (val) => Object.prototype.toString.call(val) === "[object Ob
 * Check if a value is a string
 */
 var isString = (val) => typeof val === "string";
-//#endregion
 export { dedupeHead, ensureEndingSlash, ensureLeadingSlash, formatDateString, inferRoutePath, isFunction, isLinkExternal, isLinkHttp, isLinkWithProtocol, isPlainObject, isString, normalizeRoutePath, omit, removeEndingSlash, removeLeadingSlash, resolveHeadIdentifier, resolveLocalePath, resolveRoutePathFromUrl, splitPath };
