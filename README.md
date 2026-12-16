@@ -91,7 +91,6 @@ Use `npm run dev`, or serve the `dist` folder over HTTP.
 ├── docs/                     # VuePress source files (one .md file per page)
 │   ├── .vuepress/
 │   │   ├── config.js         # Site config: head tags, navbar, theme, plugins
-│   │   ├── components/       # Custom Vue components
 │   │   ├── public/           # Static files copied as-is (logo, favicons, robots.txt, CNAME)
 │   │   └── styles/           # Theme style overrides (index.scss)
 │   ├── index.md              # Home page
