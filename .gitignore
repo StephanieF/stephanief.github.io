@@ -1,9 +1,11 @@
 # Dependencies
-node_modules
+node_modules/
 
-# VuePress default temp directory
-.vuepress/.temp
-# VuePress default cache directory
-.vuepress/.cache
-# VuePress default build output directory
-.vuepress/dist
+# VuePress generated files (rebuilt on every dev/build run).
+# Paths are relative to the repo root, so they must include docs/.
+# VuePress temp directory
+docs/.vuepress/.temp/
+# VuePress cache directory
+docs/.vuepress/.cache/
+# VuePress build output (built by GitHub Actions on deploy)
+docs/.vuepress/dist/

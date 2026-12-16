@@ -6,6 +6,8 @@
   "type": "module",
   "private": true,
   "scripts": {
+    "dev": "vuepress dev docs",
+    "build": "vuepress build docs",
     "docs:build": "vuepress build docs",
     "docs:clean-dev": "vuepress dev docs --clean-cache",
     "docs:dev": "vuepress dev docs",

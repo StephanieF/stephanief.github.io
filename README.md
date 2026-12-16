@@ -38,7 +38,7 @@ This site demonstrates practical applications of:
 
 ## Tech Stack
 
-- **Framework:** VuePress
+- **Framework:** VuePress 2 (Vite bundler, default theme)
 - **Hosting:** GitHub Pages
 - **Deployment:** Automated via GitHub Actions
 - **Performance:** Optimized for Core Web Vitals
@@ -55,34 +55,61 @@ This site demonstrates practical applications of:
 ✅ Contact integration for consulting inquiries  
 
 ## Local Development
+
+**Prerequisites:** Node.js 22.22 or newer (required by VuePress 2) and npm.
+GitHub Actions builds with Node 24.
+
 ```bash
 # Install dependencies
 npm install
 
-# Run development server
+# Run development server (http://localhost:8080 by default)
 npm run dev
 
-# Build for production
+# Run development server with a cleared cache (use if the page loads blank)
+npm run docs:clean-dev
+
+# Build for production (output: docs/.vuepress/dist)
 npm run build
 
-# Deploy to GitHub Pages
-npm run deploy
+# Update VuePress and its plugins to matching versions
+npm run docs:update-package
 ```
+
+VuePress writes generated files to `docs/.vuepress/.temp`, `.cache` and `dist`.
+They are rebuilt on every run and are git-ignored, so don't commit them.
+
+Deployment is automatic: pushing to `main` runs `.github/workflows/deploy-docs.yml`,
+which builds the site and publishes it to the `gh-pages` branch.
+
+Note: the built HTML uses root-relative paths (`/assets/...`), so opening
+`docs/.vuepress/dist/index.html` directly from disk will not load correctly.
+Use `npm run dev`, or serve the `dist` folder over HTTP.
 
 ## Project Structure
 ```
-├── docs/                  # VuePress source files
-│   ├── .vuepress/        # VuePress configuration
-│   ├── about.md          # About page
-│   ├── projects.md       # Project showcase
-│   └── insights/         # Blog/insights posts
-├── .github/              # GitHub Actions workflows
-└── README.md             # This file
+├── docs/                     # VuePress source files (one .md file per page)
+│   ├── .vuepress/
+│   │   ├── config.js         # Site config: head tags, navbar, theme, plugins
+│   │   ├── components/       # Custom Vue components
+│   │   ├── public/           # Static files copied as-is (logo, favicons, robots.txt, CNAME)
+│   │   └── styles/           # Theme style overrides (index.scss)
+│   ├── index.md              # Home page
+│   ├── consulting.md         # Consulting page
+│   ├── projects.md           # Project showcase
+│   ├── about.md              # About page
+│   └── insights/             # Blog/insights posts (index.md lists them)
+├── .github/
+│   ├── workflows/            # GitHub Actions deploy workflow
+│   └── dependabot.yml        # Dependency update config
+├── package.json              # npm scripts and dependencies
+└── README.md                 # This file
 ```
 
 ## Key Pages
 
 - **[Home](https://www.stephanie.codes)** - Introduction to my expertise and services
+- **[Consulting](https://www.stephanie.codes/consulting.html)** - Services and how to start an engagement
 - **[Projects](https://www.stephanie.codes/projects.html)** - Portfolio of software engineering projects
 - **[Insights](https://www.stephanie.codes/insights/)** - Technical writing on data, AI, and SEO
 - **[About](https://www.stephanie.codes/about.html)** - Professional background and contact info
@@ -97,7 +124,7 @@ This site represents my approach to technical problem-solving and optimization. 
 - ML/AI solution development
 - Technical content strategy
 
-📧 **Consulting inquiries:** [Contact via website](https://www.stephanie.codes/about.html)
+📧 **Consulting inquiries:** [See the Consulting page](https://www.stephanie.codes/consulting.html)
 
 ## Design Philosophy
 
@@ -143,4 +170,4 @@ Content on this site is copyrighted, but code implementations for technical feat
 
 ---
 
-**Last Updated:** January 2026
+**Last Updated:** December 2026

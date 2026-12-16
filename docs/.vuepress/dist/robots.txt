@@ -1,9 +1,0 @@
-#Algolia-Crawler-Verif: 1PBYZURK5L
-
-User-agent: *
-Allow: /
-
-Sitemap: https://www.stephanie.codes/sitemap.xml
-
-User-agent:*
-Disallow:
