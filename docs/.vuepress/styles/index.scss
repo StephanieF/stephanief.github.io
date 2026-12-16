@@ -2,7 +2,14 @@
 
 //Homepage Hero Section
 .vp-hero-description {
-  max-width: 45rem;
+  max-width: 56rem;
+  font-size: 1.3rem; // theme default is 1.6rem
+  white-space: pre-line; // show line breaks from the tagline in index.md
+
+  // keep the theme's smaller size on narrow phones
+  @media (max-width: 419px) {
+    font-size: 1.2rem;
+  }
 }
 
 // Siderail Styling
