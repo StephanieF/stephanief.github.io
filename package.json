@@ -2,7 +2,7 @@
   "name": "stephaniecodes",
   "version": "0.0.1",
   "description": "a blog",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "type": "module",
   "private": true,
   "scripts": {
