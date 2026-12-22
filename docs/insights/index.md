@@ -10,16 +10,16 @@ head:
         "@type": "CollectionPage",
         "name": "Insights",
         "description": "Thoughts on data, engineering, and technology.",
-        "url": "https://stephanief.github.io/insights/",
+        "url": "https://www.stephanie.codes/insights/",
         "author": {
           "@type": "Person",
           "name": "Stephanie Fuda",
-          "url": "https://stephanief.github.io"
+          "url": "https://www.stephanie.codes/"
         },
         "publisher": {
           "@type": "Person",
           "name": "Stephanie Fuda",
-          "url": "https://stephanief.github.io"
+          "url": "https://www.stephanie.codes/"
         },
         "mainEntity": {
           "@type": "ItemList",
@@ -29,19 +29,19 @@ head:
               "@type": "ListItem",
               "position": 1,
               "name": "Why Structured Content Is the New Foundation for AI, SEO, and User Experience",
-              "url": "https://stephanief.github.io/insights/why-structured-content-is-the-new-foundation-for-ai-seo-and-user-experience.html"
+              "url": "https://www.stephanie.codes/insights/why-structured-content-is-the-new-foundation-for-ai-seo-and-user-experience.html"
             },
             {
               "@type": "ListItem",
               "position": 2,
               "name": "Technical Implementation of GEO Strategies",
-              "url": "https://stephanief.github.io/insights/technical-implementation-of-geo-strategies.html"
+              "url": "https://www.stephanie.codes/insights/technical-implementation-of-geo-strategies.html"
             },
             {
               "@type": "ListItem",
               "position": 3,
               "name": "IFTTT vs. Zapier vs. n8n vs. Make: Comparing Automation Platforms",
-              "url": "https://stephanief.github.io/insights/ifttt-vs-zapier-vs-n8n-vs-make.html"
+              "url": "https://www.stephanie.codes/insights/ifttt-vs-zapier-vs-n8n-vs-make.html"
             }
           ]
         }

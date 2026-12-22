@@ -3,15 +3,15 @@
 [![Live Site](https://img.shields.io/badge/Live-stephanie.codes-blue)](https://www.stephanie.codes)
 [![Built with VuePress](https://img.shields.io/badge/Built%20with-VuePress-green)](https://vuepress.vuejs.org/)
 
-> My personal portfolio demonstrating expertise in data science, SEO/GEO technical consulting, and performance engineering.
+> My personal site as a Solutions Architect and Technical Lead: web platform architecture, development, and technical writing.
 
 **Live Site:** [stephanie.codes](https://www.stephanie.codes)
 
 ## About This Project
 
 This site serves multiple purposes:
-- **Professional Portfolio** - Showcasing 25+ years of software engineering and data science expertise
-- **Technical SEO Laboratory** - Testing ground for SEO/GEO implementations and optimization strategies
+- **Professional Portfolio** - Showcasing 25+ years of building web platforms for nonprofit, healthcare and commercial organizations
+- **Technical SEO Laboratory** - Testing ground for structured data, performance, and technical SEO
 - **Knowledge Sharing Platform** - Publishing insights on data, engineering, and discoverability
 
 ## What Makes This Site Special
@@ -22,7 +22,7 @@ This site serves multiple purposes:
 - Implements progressive enhancement for accessibility
 - Designed for both human users and machine understanding
 
-### SEO/GEO Technical Implementation
+### Technical SEO Implementation
 This site demonstrates practical applications of:
 - Structured data architecture for enhanced discoverability
 - Content optimization for traditional search engines and AI platforms
@@ -31,9 +31,8 @@ This site demonstrates practical applications of:
 - Analytics integration and measurement strategies
 
 ### Content Strategy
-- **Portfolio showcase** highlighting data science and engineering projects
-- **Insights blog** covering structured content, AI, SEO, and data science
-- **Case studies** demonstrating real-world problem solving
+- **Portfolio showcase** highlighting open-source side projects
+- **Insights blog** covering structured content, AI search, and automation platforms
 - **Technical documentation** making complex concepts accessible
 
 ## Tech Stack
@@ -52,7 +51,7 @@ This site demonstrates practical applications of:
 ✅ Accessibility-first approach  
 ✅ Blog/insights platform with structured content  
 ✅ Project showcase with technical details  
-✅ Contact integration for consulting inquiries  
+✅ Contact page for roles, projects and agency partnerships  
 
 ## Local Development
 
@@ -91,13 +90,20 @@ Use `npm run dev`, or serve the `dist` folder over HTTP.
 ├── docs/                     # VuePress source files (one .md file per page)
 │   ├── .vuepress/
 │   │   ├── config.js         # Site config: head tags, navbar, theme, plugins
-│   │   ├── public/           # Static files copied as-is (logo, favicons, robots.txt, CNAME)
+│   │   ├── client.js         # Registers Vue components for use in pages
+│   │   ├── components/       # ContactForm.vue: the Contact page form, with Cloudflare Turnstile
+│   │   ├── public/           # Static files copied as-is (logo, favicons, robots.txt, CNAME,
+│   │   │                     #   consulting.html, which redirects the old page to services.html)
 │   │   └── styles/           # Theme style overrides (index.scss)
 │   ├── index.md              # Home page
-│   ├── consulting.md         # Consulting page
-│   ├── projects.md           # Project showcase
+│   ├── services.md           # Services page
+│   ├── projects.md           # Work page: open-source side projects
 │   ├── about.md              # About page
+│   ├── contact.md            # Contact page
 │   └── insights/             # Blog/insights posts (index.md lists them)
+├── workers/
+│   └── contact/              # Cloudflare Worker behind /api/contact: checks the Turnstile
+│                             #   token, then saves the message to ClickUp (deployed with wrangler)
 ├── .github/
 │   ├── workflows/            # GitHub Actions deploy workflow
 │   └── dependabot.yml        # Dependency update config
@@ -108,22 +114,25 @@ Use `npm run dev`, or serve the `dist` folder over HTTP.
 ## Key Pages
 
 - **[Home](https://www.stephanie.codes)** - Introduction to my expertise and services
-- **[Consulting](https://www.stephanie.codes/consulting.html)** - Services and how to start an engagement
-- **[Projects](https://www.stephanie.codes/projects.html)** - Portfolio of software engineering projects
-- **[Insights](https://www.stephanie.codes/insights/)** - Technical writing on data, AI, and SEO
-- **[About](https://www.stephanie.codes/about.html)** - Professional background and contact info
+- **[Services](https://www.stephanie.codes/services.html)** - Services and ways to work together
+- **[Work](https://www.stephanie.codes/projects.html)** - Open-source side projects
+- **[Insights](https://www.stephanie.codes/insights/)** - Technical writing on structured content, AI search, and automation
+- **[About](https://www.stephanie.codes/about.html)** - Professional background
+- **[Contact](https://www.stephanie.codes/contact.html)** - Contact form for roles, projects and agency partnerships
 
-## Consulting Services
+## Services
 
-This site represents my approach to technical problem-solving and optimization. I offer consulting services in:
+I design and build web platforms for nonprofits, healthcare organizations and commercial teams, and I work as a senior partner to the agencies that serve them:
 
-- SEO/GEO technical strategy and implementation
-- Data architecture and pipeline engineering
-- Performance optimization for web and data systems
-- ML/AI solution development
-- Technical content strategy
+- Platform architecture and CMS migrations (Drupal, WordPress)
+- Accessibility audits and remediation (WCAG 2.2 AA)
+- Integrations and APIs
+- Analytics, measurement and reporting
+- Delivery governance: code review, CI/CD approval gates and audit-ready records
 
-📧 **Consulting inquiries:** [See the Consulting page](https://www.stephanie.codes/consulting.html)
+For GEO, AEO and visibility in AI search, see my agency, [CitedBy](https://citedby.agency/).
+
+📧 **Inquiries:** [See the Services page](https://www.stephanie.codes/services.html) or [get in touch](https://www.stephanie.codes/contact.html)
 
 ## Design Philosophy
 
@@ -136,7 +145,7 @@ This site embodies the principle that effective digital presence requires:
 ## Learning & Experimentation
 
 This repository also serves as a learning platform where I:
-- Test new SEO/GEO optimization techniques
+- Test new technical SEO techniques
 - Experiment with performance improvements
 - Implement structured data strategies
 - Document findings through insights posts
@@ -159,7 +168,7 @@ Content on this site is copyrighted, but code implementations for technical feat
 
 ## About the Author
 
-**Stephanie Fuda** is a data scientist and SEO/GEO technical consultant with over 25 years of software engineering experience. She specializes in architecting discoverable, high-performance systems at the intersection of data science and search intelligence.
+**Stephanie Fuda** is a Solutions Architect and Technical Lead with more than 25 years of experience building web platforms for nonprofit, healthcare and commercial organizations. She works on platform architecture, integrations, migrations, accessibility and delivery governance.
 
 **Connect:**
 - Portfolio: [stephanie.codes](https://www.stephanie.codes)

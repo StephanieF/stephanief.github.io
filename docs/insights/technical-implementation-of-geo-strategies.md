@@ -2,10 +2,9 @@
 title: "Technical Implementation of GEO Strategies"
 author: "Stephanie Fuda"
 date: 2026-03-12
-description: "How structured content and schema.org become the primary interface for humans *and* machines — actionable steps to move from messy pages to structured, machine‑legible content."
-tags: ["structured content","schema.org","AI","SEO","UX"]
-canonical_url: "https://stephanief.github.io/docs/insights/why-structured-content-is-the-new-foundation-for-ai-seo-and-user-experience/"
-image: "/assets/images/structured-content-hero.jpg"
+description: "How to implement GEO in a way that aligns with structured content, schema.org, and AI-era search."
+tags: ["GEO","structured content","schema.org","AI","SEO"]
+canonical_url: "https://www.stephanie.codes/insights/technical-implementation-of-geo-strategies.html"
 head:
   - - script
     - { type: "application/ld+json" }
@@ -13,52 +12,49 @@ head:
       {
         "@context": "https://schema.org",
         "@type": "Article",
-        "@id": "https://stephanief.github.io/docs/insights/why-structured-content-is-the-new-foundation-for-ai-seo-and-user-experience/#article",
+        "@id": "https://www.stephanie.codes/insights/technical-implementation-of-geo-strategies.html#article",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://stephanief.github.io/docs/insights/why-structured-content-is-the-new-foundation-for-ai-seo-and-user-experience/"
+          "@id": "https://www.stephanie.codes/insights/technical-implementation-of-geo-strategies.html"
         },
-        "headline": "Why Structured Content Is the New Foundation for AI, SEO, and User Experience",
-        "alternativeHeadline": "How schema.org and content models make AI and search behave better",
-        "image": [
-          "https://stephanief.github.io/assets/images/structured-content-hero.jpg"
-        ],
+        "headline": "Technical Implementation of GEO Strategies",
         "author": {
           "@type": "Person",
-          "@id": "https://stephanief.github.io/#stephanie-fuda",
+          "@id": "https://www.stephanie.codes/#person",
           "name": "Stephanie Fuda",
-          "url": "https://stephanief.github.io/about/",
+          "url": "https://www.stephanie.codes/about.html",
           "sameAs": [
             "https://twitter.com/stephfuda"
           ]
         },
         "publisher": {
           "@type": "Organization",
-          "@id": "https://stephanief.github.io/#org",
+          "@id": "https://www.stephanie.codes/#org",
           "name": "Stephanie Fuda",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://stephanief.github.io/assets/images/logo.png"
+            "url": "https://www.stephanie.codes/StephanieCodes-Logo-2.png"
           }
         },
-        "datePublished": "2025-11-30T00:00:00Z",
-        "dateModified": "2025-11-30T00:00:00Z",
-        "description": "Structured content and schema.org as the foundation for AI, SEO, and user experience, with pragmatic steps to migrate from legacy pages.",
-        "keywords": "structured content,schema.org,AI,SEO,UX",
+        "datePublished": "2026-03-12T00:00:00Z",
+        "dateModified": "2026-03-12T00:00:00Z",
+        "description": "How to implement GEO in a way that aligns with structured content, schema.org, and AI-era search.",
+        "keywords": "GEO,structured content,schema.org,AI,SEO",
         "articleSection": [
+          "GEO",
           "Content modeling",
           "Schema.org",
-          "AI",
-          "UX",
-          "Decoupled architectures"
+          "AI"
         ],
         "isAccessibleForFree": true
       }
 ---
 
+# Technical Implementation of GEO Strategies
+
 GEO is often framed as a strategy shift, but its real leverage shows up in the details of your content models, markup, and delivery stack. This post walks through how to implement GEO in a way that aligns with structured content, schema.org, and AI-era search.
 
-## Technical Implementation of GEO Strategies
+> This article is still being written. In the meantime, read [Why Structured Content Is the New Foundation for AI, SEO, and User Experience](/insights/why-structured-content-is-the-new-foundation-for-ai-seo-and-user-experience.html), or [get in touch](https://citedby.agency/contact/) if you want to talk through GEO implementation today.
 
 Before you change templates or pipelines, decide what “good” GEO looks like for your organization. Typical technical goals include:
 - AI systems can identify your key entities (organization, products, people, locations, services) without guessing from layout.

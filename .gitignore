@@ -9,3 +9,6 @@ docs/.vuepress/.temp/
 docs/.vuepress/.cache/
 # VuePress build output (built by GitHub Actions on deploy)
 docs/.vuepress/dist/
+
+# Wrangler local cache (Cloudflare Worker in workers/)
+.wrangler/

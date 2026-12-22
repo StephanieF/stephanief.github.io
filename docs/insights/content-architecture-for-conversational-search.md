@@ -4,7 +4,7 @@ author: "Stephanie Fuda"
 date: 2026-06-25
 description: "Voice assistants, AI chatbots, and conversational search interfaces don't navigate your site — they extract answers. Content built for scrolling rarely survives the trip into a chat window."
 tags: ["content architecture","conversational search","GEO","AEO","structured content"]
-canonical_url: "https://stephanief.github.io/docs/insights/content-architecture-for-conversational-search/"
+canonical_url: "https://www.stephanie.codes/insights/content-architecture-for-conversational-search.html"
 head:
   - - script
     - { type: "application/ld+json" }
@@ -12,29 +12,29 @@ head:
       {
         "@context": "https://schema.org",
         "@type": "Article",
-        "@id": "https://stephanief.github.io/docs/insights/content-architecture-for-conversational-search/#article",
+        "@id": "https://www.stephanie.codes/insights/content-architecture-for-conversational-search.html#article",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://stephanief.github.io/docs/insights/content-architecture-for-conversational-search/"
+          "@id": "https://www.stephanie.codes/insights/content-architecture-for-conversational-search.html"
         },
         "headline": "Content Architecture for Conversational Search",
         "alternativeHeadline": "Structuring content to survive being asked, not read",
         "author": {
           "@type": "Person",
-          "@id": "https://stephanief.github.io/#stephanie-fuda",
+          "@id": "https://www.stephanie.codes/#person",
           "name": "Stephanie Fuda",
-          "url": "https://stephanief.github.io/about/",
+          "url": "https://www.stephanie.codes/about.html",
           "sameAs": [
             "https://twitter.com/stephfuda"
           ]
         },
         "publisher": {
           "@type": "Organization",
-          "@id": "https://stephanief.github.io/#org",
+          "@id": "https://www.stephanie.codes/#org",
           "name": "Stephanie Fuda",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://stephanief.github.io/assets/images/logo.png"
+            "url": "https://www.stephanie.codes/StephanieCodes-Logo-2.png"
           }
         },
         "datePublished": "2026-06-25T00:00:00Z",
@@ -51,11 +51,11 @@ head:
       }
 ---
 
-## Content Architecture for Conversational Search
+# Content Architecture for Conversational Search
 
 Voice assistants, AI chatbots, and conversational search interfaces don't navigate your site — they extract answers. Content architected for scrolling and skimming rarely survives the trip into a chat window, where it gets pulled out of context, stripped of layout, and read back as a single answer.
 
-> This article is still being written. In the meantime, read [Why Structured Content Is the New Foundation for AI, SEO, and User Experience](/insights/why-structured-content-is-the-new-foundation-for-ai-seo-and-user-experience.html), or [get in touch](../consulting.md) if you want to talk through content architecture for conversational search today.
+> This article is still being written. In the meantime, read [Why Structured Content Is the New Foundation for AI, SEO, and User Experience](/insights/why-structured-content-is-the-new-foundation-for-ai-seo-and-user-experience.html), or [get in touch](/contact.html) if you want to talk through content architecture for conversational search today.
 
 ## Ready to architect for conversation?
 

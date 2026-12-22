@@ -1,11 +1,10 @@
 ---
-title: "Why Structured Content Is the New Foundation for AI, SEO, and User Experience"
+title: "Structured Content for AI, SEO, and UX"
 author: "Stephanie Fuda"
 date: 2025-11-30
 description: "How structured content and schema.org become the primary interface for humans *and* machines — actionable steps to move from messy pages to structured, machine‑legible content."
 tags: ["structured content","schema.org","AI","SEO","UX"]
-canonical_url: "https://stephanief.github.io/docs/insights/why-structured-content-is-the-new-foundation-for-ai-seo-and-user-experience/"
-image: "/assets/images/structured-content-hero.jpg"
+canonical_url: "https://www.stephanie.codes/insights/why-structured-content-is-the-new-foundation-for-ai-seo-and-user-experience.html"
 head:
   - - script
     - { type: "application/ld+json" }
@@ -13,32 +12,29 @@ head:
       {
         "@context": "https://schema.org",
         "@type": "Article",
-        "@id": "https://stephanief.github.io/docs/insights/why-structured-content-is-the-new-foundation-for-ai-seo-and-user-experience/#article",
+        "@id": "https://www.stephanie.codes/insights/why-structured-content-is-the-new-foundation-for-ai-seo-and-user-experience.html#article",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://stephanief.github.io/docs/insights/why-structured-content-is-the-new-foundation-for-ai-seo-and-user-experience/"
+          "@id": "https://www.stephanie.codes/insights/why-structured-content-is-the-new-foundation-for-ai-seo-and-user-experience.html"
         },
         "headline": "Why Structured Content Is the New Foundation for AI, SEO, and User Experience",
         "alternativeHeadline": "How schema.org and content models make AI and search behave better",
-        "image": [
-          "https://stephanief.github.io/assets/images/structured-content-hero.jpg"
-        ],
         "author": {
           "@type": "Person",
-          "@id": "https://stephanief.github.io/#stephanie-fuda",
+          "@id": "https://www.stephanie.codes/#person",
           "name": "Stephanie Fuda",
-          "url": "https://stephanief.github.io/about/",
+          "url": "https://www.stephanie.codes/about.html",
           "sameAs": [
             "https://twitter.com/stephfuda"
           ]
         },
         "publisher": {
           "@type": "Organization",
-          "@id": "https://stephanief.github.io/#org",
+          "@id": "https://www.stephanie.codes/#org",
           "name": "Stephanie Fuda",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://stephanief.github.io/assets/images/logo.png"
+            "url": "https://www.stephanie.codes/StephanieCodes-Logo-2.png"
           }
         },
         "datePublished": "2025-11-30T00:00:00Z",
@@ -56,13 +52,15 @@ head:
       }
 ---
 
+# Why Structured Content Is the New Foundation for AI, SEO, and User Experience
+
 Over the past few decades, organizations have steadily adopted content management systems, experimented with decoupled architectures, and cycled through generation after generation of web frameworks.
 
 Underneath all of that, the real story is simpler and much more durable: **structured content and structured data are becoming the primary interface to both humans *and* machines.**
 
 **How we model content, annotate it with standards like [schema.org](https://schema.org), and expose it cleanly is what will determine whether AI systems, search engines, and real people can actually understand and safely use and reuse what we publish.**
 
-### From pages for people to data for humans *and* machines
+## From pages for people to data for humans *and* machines
 
 Historically, the web was page-centric. We talked about “pages”, “layouts”, and “templates,” and our CMS interfaces mirrored that mental model. Editors thought in terms of layout and visual tweaks; developers thought in terms of routes and components.
 
@@ -74,7 +72,7 @@ What changed?
 
 That shift surfaced an uncomfortable truth: **if your content model is fuzzy, your AI, SEO, and UX will be fuzzy too.**
 
-### Content modeling as stealth governance
+## Content modeling as stealth governance
 
 The plan: **Treat** **content modeling as a governance strategy**, not just a technical exercise.
 
@@ -90,7 +88,7 @@ The result is "stealth governance": editors get guidance without having to sit t
 - Structured fields become **reliable features** for search indexes, analytics, and personalization engines.
 - LLMs and agents can rely on those fields as **facts with clear meaning**, instead of guessing from messy prose.
 
-### Why [[schema.org](https://schema.org)] matters more in the AI era than it did in the “10 blue links” era
+## Why [[schema.org](https://schema.org)] matters more in the AI era than it did in the “10 blue links” era
 
 In the old search world, you could sometimes get away with unstructured HTML as long as your copy was decent and your technical SEO was not completely broken. Structured data (JSON‑LD, microdata) was mostly about “rich results”: star ratings, FAQ accordions, breadcrumbs.
 
@@ -110,7 +108,7 @@ In the AI era, that is no longer enough.
 
 Put bluntly: [**schema.org](https://schema.org) is not just an SEO feature; it is a prerequisite for being legible to AI.**
 
-### Structured content → better AI behavior
+## Structured content → better AI behavior
 
 Most RAG and agent architectures follow the same pattern:
 
@@ -135,7 +133,7 @@ On top of that, you can expose structured **tools** to your agents:
 
 All of those tools become trustworthy *because* your content models and schema are well defined. The agent is not scraping a page and hoping; it is following relationships.
 
-### Structured data as UX, not just plumbing
+## Structured data as UX, not just plumbing
 
 It is tempting to file all of this under “SEO” or “data engineering” and keep UX in a separate lane. however under examination we can see **structured content is a UX feature.**
 
@@ -152,7 +150,7 @@ Good structured content lets you build:
 - Safer personalization.
 - Clearer journeys for humans, and clearer signals for machines.
 
-### Practical steps to get from “messy pages” to structured content
+## Practical steps to get from “messy pages” to structured content
 
 If you are staring at a legacy CMS or a Drupal/WordPress site that has grown wild over a decade, this can feel theoretical. It is not.
 
@@ -168,7 +166,7 @@ Here is a pragmatic, incremental path that came up again and again at Decoupled 
 
 Done well, this loop creates the political capital to expand the model to more content types, more channels, and more ambitious AI use cases.
 
-### Decoupling is the enabler; structure is the payoff
+## Decoupling is the enabler; structure is the payoff
 
 Decoupled architectures, edge delivery, headless CMSs, React component libraries, vector databases—these are all means to an end. The real leverage comes from **clean, structured, well‑governed content** expressed in shared schemas.
 
@@ -189,4 +187,4 @@ Start small, pick one slice of your domain, and treat structured content and [sc
 
 ## Want to work together?
 
-If you're thinking about how to restructure your content, implement schema.org, or use data to drive your SEO/GEO/AEO performance [let's talk](../consulting.md).
+If you're thinking about how to restructure your content, implement schema.org, or use data to drive your SEO/GEO/AEO performance [let's talk](https://citedby.agency/contact/).

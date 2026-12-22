@@ -1,10 +1,10 @@
 ---
-title: "IFTTT vs. Zapier vs. n8n vs. Make: Comparing Automation Platforms"
+title: "IFTTT vs. Zapier vs. n8n vs. Make Compared"
 author: "Stephanie Fuda"
 date: 2026-06-25
 description: "A practical comparison of IFTTT, Zapier, n8n, and Make — what each platform is actually good at, where it falls apart, and how to pick the right one for reclaiming your time."
 tags: ["automation","IFTTT","Zapier","n8n","Make","no-code"]
-canonical_url: "https://stephanief.github.io/docs/insights/ifttt-vs-zapier-vs-n8n-vs-make/"
+canonical_url: "https://www.stephanie.codes/insights/ifttt-vs-zapier-vs-n8n-vs-make.html"
 head:
   - - script
     - { type: "application/ld+json" }
@@ -12,29 +12,29 @@ head:
       {
         "@context": "https://schema.org",
         "@type": "Article",
-        "@id": "https://stephanief.github.io/docs/insights/ifttt-vs-zapier-vs-n8n-vs-make/#article",
+        "@id": "https://www.stephanie.codes/insights/ifttt-vs-zapier-vs-n8n-vs-make.html#article",
         "mainEntityOfPage": {
           "@type": "WebPage",
-          "@id": "https://stephanief.github.io/docs/insights/ifttt-vs-zapier-vs-n8n-vs-make/"
+          "@id": "https://www.stephanie.codes/insights/ifttt-vs-zapier-vs-n8n-vs-make.html"
         },
         "headline": "IFTTT vs. Zapier vs. n8n vs. Make: Comparing Automation Platforms",
         "alternativeHeadline": "Which automation platform actually gives you your time back?",
         "author": {
           "@type": "Person",
-          "@id": "https://stephanief.github.io/#stephanie-fuda",
+          "@id": "https://www.stephanie.codes/#person",
           "name": "Stephanie Fuda",
-          "url": "https://stephanief.github.io/about/",
+          "url": "https://www.stephanie.codes/about.html",
           "sameAs": [
             "https://twitter.com/stephfuda"
           ]
         },
         "publisher": {
           "@type": "Organization",
-          "@id": "https://stephanief.github.io/#org",
+          "@id": "https://www.stephanie.codes/#org",
           "name": "Stephanie Fuda",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://stephanief.github.io/assets/images/logo.png"
+            "url": "https://www.stephanie.codes/StephanieCodes-Logo-2.png"
           }
         },
         "datePublished": "2026-06-25T00:00:00Z",
@@ -49,6 +49,8 @@ head:
         "isAccessibleForFree": true
       }
 ---
+
+# IFTTT vs. Zapier vs. n8n vs. Make: Comparing Automation Platforms
 
 In a world where AI promises to transform the future, what most people truly need right now is a smarter way to reclaim their time — by handing off the repetitive tasks that quietly consume their most productive hours.
 
@@ -152,4 +154,4 @@ None of these are wrong choices — they're built for different people solving d
 
 ## Want to work together?
 
-If you're trying to figure out which of your team's repetitive tasks are worth automating, and which platform fits your stack and skill level, [let's talk](../consulting.md).
+If you're trying to figure out which of your team's repetitive tasks are worth automating, and which platform fits your stack and skill level, [let's talk](/contact.html).

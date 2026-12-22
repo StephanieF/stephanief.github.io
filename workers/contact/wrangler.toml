@@ -1,0 +1,33 @@
+# Contact form Worker for www.stephanie.codes
+#
+# The Contact page posts to /api/contact. This Worker checks the
+# Cloudflare Turnstile token, then creates a task in the ClickUp list
+# "Contact form submissions" (Space: Stephanie.Codes). A ClickUp
+# automation on that list assigns the task, which sends the notification.
+#
+# Deploy from this folder:
+#   wrangler deploy
+#   wrangler secret put TURNSTILE_SECRET   # Turnstile widget secret key
+#   wrangler secret put CLICKUP_TOKEN      # ClickUp personal API token
+#
+# Secrets are never committed. Everything below is safe to publish.
+
+name = "stephanie-codes-contact"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Only reachable through the route below, not on workers.dev.
+workers_dev = false
+preview_urls = false
+
+routes = [
+  { pattern = "www.stephanie.codes/api/contact", zone_name = "stephanie.codes" }
+]
+
+[vars]
+# Frontend hostnames allowed to send tokens. Never add localhost here.
+TURNSTILE_HOSTNAMES = "www.stephanie.codes,stephanie.codes"
+CLICKUP_LIST_ID = "1800290000023608"
+
+[observability]
+enabled = true

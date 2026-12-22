@@ -1,181 +1,112 @@
 ---
-title: Projects
+title: "Work: Open-Source Projects and Experiments"
+description: "Open-source side projects and experiments by Stephanie Fuda, built to try out new tools and ideas."
+# CASE STUDIES HIDDEN until the details are ready. To bring them back:
+#   1. Swap the title and description above for these two:
+# title: "Work: Case Studies in Web Platform Architecture, Drupal Development and Performance"
+# description: "Case studies in web platform architecture, Drupal development, CMS migrations, APIs and performance, plus open-source side projects by Stephanie Fuda."
+#   2. Put these three items back at the top of itemListElement below, renumber
+#      the side projects 4 to 6, and set "name" to "Work: case studies and side projects":
+# { "@type": "ListItem", "position": 1, "item": { "@type": "CreativeWork", "name": "Cutting server costs and technical debt for a specialty publisher", "about": "Web performance and refactoring", "author": { "@id": "https://www.stephanie.codes/#person" } } },
+# { "@type": "ListItem", "position": 2, "item": { "@type": "CreativeWork", "name": "A full-stack web platform for a financial services company", "about": "Full-stack web development and release management", "author": { "@id": "https://www.stephanie.codes/#person" } } },
+# { "@type": "ListItem", "position": 3, "item": { "@type": "CreativeWork", "name": "Drupal platforms, migrations and APIs for nonprofit and commercial clients", "about": "Drupal architecture, data migration and API development", "author": { "@id": "https://www.stephanie.codes/#person" } } },
+#   3. Remove the comment markers around the case studies in the page content.
+#   4. Restore the links to this page in index.md (main button) and services.md (last line).
+#   5. Mention the case studies again in README.md (Content Strategy, Project Structure, Key Pages).
 head:
   - - script
-    - { type: "application/ld+json" }
+    - type: application/ld+json
     - |
       {
         "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "CollectionPage",
-            "@id": "https://stephanief.github.io/projects#page",
-            "url": "https://stephanief.github.io/projects",
-            "name": "Projects",
-            "description": "Portfolio of software engineering projects showcasing technical skills, problem-solving, and creativity across multiple technologies and domains.",
-            "isPartOf": {
-              "@id": "https://stephanief.github.io/#website"
-            },
-            "about": {
-              "@id": "https://stephanief.github.io/#person"
-            },
-            "mainEntity": {
-              "@type": "ItemList",
-              "@id": "https://stephanief.github.io/projects#projects",
-              "itemListElement": [
-                {
-                  "@type": "ListItem",
-                  "position": 1,
-                  "item": {
-                    "@type": "SoftwareApplication",
-                    "@id": "https://stephanief.github.io/projects#synthwave-ipsum",
-                    "name": "Synthwave Ipsum",
-                    "url": "https://loremipsumawesome.com/",
-                    "description": "A vibe-coded Lorem Ipsum generator designed to minimize time and cost, with an emphasis on learning and knowledge sharing through writing.",
-                    "dateCreated": "2025",
-                    "creator": {
-                      "@id": "https://stephanief.github.io/#person"
-                    },
-                    "codeRepository": "https://github.com/StephanieF/synthwave-lorem",
-                    "applicationCategory": "Utility",
-                    "offers": {
-                      "@type": "Offer",
-                      "price": "0",
-                      "priceCurrency": "USD"
-                    }
-                  }
-                },
-                {
-                  "@type": "ListItem",
-                  "position": 2,
-                  "item": {
-                    "@type": "SoftwareApplication",
-                    "@id": "https://stephanief.github.io/projects#visual-detective",
-                    "name": "Visual Detective",
-                    "url": "https://chatgpt.com/g/g-DhaGfosbH-visual-detective",
-                    "description": "AI image analysis tool that detects and explains manipulations made by AI generation tools, highlighting changes and their locations within images.",
-                    "dateCreated": "2025",
-                    "creator": {
-                      "@id": "https://stephanief.github.io/#person"
-                    },
-                    "applicationCategory": "ImageAnalysis",
-                    "offers": {
-                      "@type": "Offer",
-                      "price": "0",
-                      "priceCurrency": "USD"
-                    }
-                  }
-                },
-                {
-                  "@type": "ListItem",
-                  "position": 3,
-                  "item": {
-                    "@type": "SoftwareApplication",
-                    "@id": "https://stephanief.github.io/projects#personal-site",
-                    "name": "Personal Site",
-                    "url": "https://stephanief.github.io/",
-                    "description": "Personal portfolio and blog site built with VuePress, featuring technical content and project documentation.",
-                    "dateCreated": "2024",
-                    "creator": {
-                      "@id": "https://stephanief.github.io/#person"
-                    },
-                    "codeRepository": "https://github.com/StephanieF/stephanief.github.io",
-                    "applicationCategory": "WebApplication"
-                  }
-                },
-                {
-                  "@type": "ListItem",
-                  "position": 4,
-                  "item": {
-                    "@type": "SoftwareApplication",
-                    "@id": "https://stephanief.github.io/projects#vscode-php",
-                    "name": "VSCode - PHP",
-                    "url": "https://github.com/StephanieF/vscode-php",
-                    "description": "Docker-based PHP executable solution for Ubuntu users, providing seamless integration with VSCode, Terminus, and other applications without maintaining a full PHP installation.",
-                    "dateCreated": "2022",
-                    "creator": {
-                      "@id": "https://stephanief.github.io/#person"
-                    },
-                    "codeRepository": "https://github.com/StephanieF/vscode-php",
-                    "applicationCategory": "DeveloperApplication",
-                    "applicationSubCategory": "Docker"
-                  }
-                }
-              ]
-            }
-          }
-        ]
+        "@type": "CollectionPage",
+        "name": "Work: open-source side projects",
+        "url": "https://www.stephanie.codes/projects.html",
+        "author": { "@id": "https://www.stephanie.codes/#person" },
+        "mainEntity": {
+          "@type": "ItemList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareSourceCode", "name": "Synthwave Ipsum", "codeRepository": "https://github.com/StephanieF/synthwave-lorem" } },
+            { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareSourceCode", "name": "Atari 2600 games: Donkey Kong, Pac-Man and Blackjack", "codeRepository": "https://github.com/StephanieF/Pac-Man" } },
+            { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareSourceCode", "name": "VSCode PHP through Docker", "codeRepository": "https://github.com/StephanieF/vscode-php" } }
+          ]
+        }
       }
 ---
 
-# Projects
+# Work
 
-Personal projects allow me to practice technical skills, problem-solving abilities, and creativity by experimenting with languages, products, and optimization strategies that I may not use during the execution of my daily work.
+<!-- CASE STUDIES HIDDEN: remove this line and the matching end line to show them.
 
-From performance optimization to discoverability architecture, these projects showcase both technical implementation and strategic thinking.
+A few projects that show how I work: the problem, what I built, and what changed. Client names stay private, so each one is described by the type of organization. After the case studies you'll find the Lab, where I build things to try out new tools.
 
-Everything is open source; please fork the work or comment back; the best code is collaborative.
+## Case studies
 
-## 2027
+### Cutting server costs and technical debt for a specialty publisher
 
-The empty glass is full of potential.
+- **Organization:** a specialty magazine and book publisher.
+- **The problem:** [PLACEHOLDER: what was slow, costly or hard to change on the site].
+- **What I built:** [PLACEHOLDER: the code and infrastructure changes you made].
+- **What changed:** server CPU costs dropped by 40% and technical debt by 30%.
 
-## 2026
+### A full-stack web platform for a financial services company
 
-### Atari 2600 Games
+- **Organization:** a large financial services company.
+- **The problem:** [PLACEHOLDER: what the platform needed to do, or what wasn't working].
+- **What I built:** full-stack web solutions, from databases and services to the user interface, and I led development and release cycles from start to finish.
+- **What changed:** the platform served more than 600,000 page views a month. [PLACEHOLDER: any other result you can share].
 
-It's nice to build something fun and simple.
-I loved the Atari 2600 games and wanted to recreate some classics. Built Using React/Node/Cloudflare Pages.
+### Drupal platforms, migrations and APIs for nonprofit and commercial clients
 
-[Play Donky Kong](https://donkeykong.stephanie-fuda.workers.dev/)  [Repo](https://github.com/StephanieF/DonkeyKong)
+- **Organization:** nonprofit and commercial organizations, through my own practice from 2007 to 2019, often three to five projects at once.
+- **The problem:** [PLACEHOLDER: a typical starting point, for example an older site that editors struggled with or data spread across systems].
+- **What I built:** Drupal architecture, custom modules, data migrations and custom APIs.
+- **What changed:** delivery became 15% more efficient, and the sites improved in performance, ease of editing and accessibility compliance. [PLACEHOLDER: one specific example, if you have one].
 
-[Play Pac-Man](https://pac-man.stephanie-fuda.workers.dev/)  [Repo](https://github.com/StephanieF/Pac-Man)
+### [PLACEHOLDER: a recent project, by type]
 
-[Play Blackjack](#)  [Repo](https://github.com/StephanieF/Blackjack)
+- **Organization:** [PLACEHOLDER: type of organization only].
+- **The problem:** [PLACEHOLDER].
+- **What I built:** [PLACEHOLDER].
+- **What changed:** [PLACEHOLDER: a result you can stand behind].
 
-### Local Lore - In progress
+END OF HIDDEN CASE STUDIES -->
 
-A local LLM-driven documentation engine focusing on privacy and domain specific information.
+## Lab
 
-### Lector - In progress
+These are personal projects where I try new tools and ideas. They're all open source, so feel free to fork them or leave a comment.
 
-AI-powered ePub reader for Linux with intelligent pronunciation of technical terms, mathematical notation, and domain-specific vocabulary.
+### 2026
 
-### Arbor - In progress
+**Atari 2600 games.** Classic games rebuilt for fun and simplicity with React, Node and Cloudflare.
 
-### Heat Lens - In progress
+- [Play Donkey Kong](https://donkeykong.stephanie-fuda.workers.dev/) ([code](https://github.com/StephanieF/DonkeyKong))
+- [Play Pac-Man](https://pac-man.stephanie-fuda.workers.dev/) ([code](https://github.com/StephanieF/Pac-Man))
+- Blackjack ([code](https://github.com/StephanieF/Blackjack))
 
-AI-powered heatmap and clickmap analytics tool. Integrates with Google Analytics to visualize user behavior through intelligent interaction tracking.
+**In progress:**
 
-## 2025
+- **Local Lore:** a privacy-focused documentation engine that uses a local LLM for domain-specific information.
+- **Lector:** an AI-powered ePub reader for Linux that pronounces technical terms, math notation and domain vocabulary.
+  <!-- HIDDEN until it has a description:
+  - **Arbor:** [PLACEHOLDER: one-line description].
+  -->
+- **Heat Lens:** an AI-powered heatmap and clickmap analytics tool that works with Google Analytics.
 
-### Synthwave Ipsum
+### 2025
 
-As an experiment in "Vibe Coding" I've created a Lorem Ipsum generator, with a goal of keeping the time and cost as low as possible.
+**Synthwave Ipsum.** A lorem ipsum generator with an API, built on Cloudflare Workers. This one was purely an experiment: I wanted to try vibe coding firsthand on something small and low-cost. It's not part of my normal workflow, but trying new approaches is what the Lab is for. [Visit the site](https://loremipsumawesome.com/), [see the code](https://github.com/StephanieF/synthwave-lorem) or [read how I built it](https://medium.com/@stephaniefuda/from-zero-to-deployed-my-first-vibe-coding-experiment-cbf533c5f609).
 
-The secondary goal was to start creating medium posts as a way to share knowledge and practice writing skills.
+**Visual Detective.** An experiment in the ChatGPT ecosystem that checks whether AI has manipulated an image, shows where and how, and lets you know. [Try Visual Detective](https://chatgpt.com/g/g-DhaGfosbH-visual-detective).
 
-[Lorem Ipsum Awesome](https://loremipsumawesome.com/)  [Repo](https://github.com/StephanieF/synthwave-lorem)  [Medium Post](https://medium.com/@stephaniefuda/from-zero-to-deployed-my-first-vibe-coding-experiment-cbf533c5f609)
+### 2024
 
-### Visual Detective
+**This site.** Built with VuePress. [See the code](https://github.com/StephanieF/stephanief.github.io).
 
-Images manipulated by AI generation can be hard to spot by simply looking. This tool highlights and explains the changes made by AI tools.
+### 2022
 
-As an experiment in building tools for the ChatGPT ecosphere I've created an image review tool that let's you know if an image has been maniputlated by AI and how/where those changes have been made to the image.
-[Visual Detective](https://chatgpt.com/g/g-DhaGfosbH-visual-detective)
+**VSCode PHP through Docker.** As a Linux user, I needed VSCode, Terminus and other apps to find a PHP executable without a full local PHP install. This Docker image, with steps to set up and remove the container, works as that local executable. [See the code](https://github.com/StephanieF/vscode-php).
 
-## 2024
+## Want something like this built?
 
-### Personal Site
-
-Built in VuePress with a smattering of plugins. I've not yet had time to figure out custom theming.
-[Personal Site Repo](https://github.com/StephanieF/stephanief.github.io)
-
-## 2022
-
-### VSCode - PHP
-
-As an linux user, getting a PHP executable file set up in a way where my VSCode, Terminus ans other applications could find it, without having to maintain a full php install on my machines was a bit of a hassle.
-
-I've created a docker image, with instructions on how to set up and remove a container and use it as a local executable.
-[VSCode - PHP](https://github.com/StephanieF/vscode-php)
+See [the services I offer](/services.html) or [get in touch](/contact.html).
