@@ -129,6 +129,7 @@ export default defineUserConfig({
     navbar: [
       { text: 'Home', link: '/' },
       { text: 'Services', link: '/services.html' },
+      { text: 'Drupal Upgrades', link: '/drupal-upgrades.html' },
       '/insights/',
       { text: 'Work', link: '/projects.html' },
       '/about',
