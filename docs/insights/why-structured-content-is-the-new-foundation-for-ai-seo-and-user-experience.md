@@ -19,24 +19,10 @@ head:
         },
         "headline": "Why Structured Content Is the New Foundation for AI, SEO, and User Experience",
         "alternativeHeadline": "How schema.org and content models make AI and search behave better",
-        "author": {
-          "@type": "Person",
-          "@id": "https://www.stephanie.codes/#person",
-          "name": "Stephanie Fuda",
-          "url": "https://www.stephanie.codes/about.html",
-          "sameAs": [
-            "https://twitter.com/stephfuda"
-          ]
-        },
-        "publisher": {
-          "@type": "Organization",
-          "@id": "https://www.stephanie.codes/#org",
-          "name": "Stephanie Fuda",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.stephanie.codes/StephanieCodes-Logo-2.png"
-          }
-        },
+        "image": "https://www.stephanie.codes/social-card.png",
+        "author": { "@id": "https://www.stephanie.codes/#person" },
+        "publisher": { "@id": "https://www.stephanie.codes/#person" },
+        "isPartOf": { "@id": "https://www.stephanie.codes/#website" },
         "datePublished": "2025-11-30T00:00:00Z",
         "dateModified": "2025-11-30T00:00:00Z",
         "description": "Structured content and schema.org as the foundation for AI, SEO, and user experience, with pragmatic steps to migrate from legacy pages.",

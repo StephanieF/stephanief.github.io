@@ -19,24 +19,10 @@ head:
         },
         "headline": "Schema Markup Strategies for AI Discovery",
         "alternativeHeadline": "Making your site machine-legible before AI systems decide to skip it",
-        "author": {
-          "@type": "Person",
-          "@id": "https://www.stephanie.codes/#person",
-          "name": "Stephanie Fuda",
-          "url": "https://www.stephanie.codes/about.html",
-          "sameAs": [
-            "https://twitter.com/stephfuda"
-          ]
-        },
-        "publisher": {
-          "@type": "Organization",
-          "@id": "https://www.stephanie.codes/#org",
-          "name": "Stephanie Fuda",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.stephanie.codes/StephanieCodes-Logo-2.png"
-          }
-        },
+        "image": "https://www.stephanie.codes/social-card.png",
+        "author": { "@id": "https://www.stephanie.codes/#person" },
+        "publisher": { "@id": "https://www.stephanie.codes/#person" },
+        "isPartOf": { "@id": "https://www.stephanie.codes/#website" },
         "datePublished": "2026-06-25T00:00:00Z",
         "dateModified": "2026-06-25T00:00:00Z",
         "description": "AI systems don't infer your business from a webpage — they read the markup, or they read nothing at all. Most sites are publishing for the layout and forgetting the layer underneath it.",

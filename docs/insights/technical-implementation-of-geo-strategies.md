@@ -18,24 +18,10 @@ head:
           "@id": "https://www.stephanie.codes/insights/technical-implementation-of-geo-strategies.html"
         },
         "headline": "Technical Implementation of GEO Strategies",
-        "author": {
-          "@type": "Person",
-          "@id": "https://www.stephanie.codes/#person",
-          "name": "Stephanie Fuda",
-          "url": "https://www.stephanie.codes/about.html",
-          "sameAs": [
-            "https://twitter.com/stephfuda"
-          ]
-        },
-        "publisher": {
-          "@type": "Organization",
-          "@id": "https://www.stephanie.codes/#org",
-          "name": "Stephanie Fuda",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.stephanie.codes/StephanieCodes-Logo-2.png"
-          }
-        },
+        "image": "https://www.stephanie.codes/social-card.png",
+        "author": { "@id": "https://www.stephanie.codes/#person" },
+        "publisher": { "@id": "https://www.stephanie.codes/#person" },
+        "isPartOf": { "@id": "https://www.stephanie.codes/#website" },
         "datePublished": "2026-03-12T00:00:00Z",
         "dateModified": "2026-03-12T00:00:00Z",
         "description": "How to implement GEO in a way that aligns with structured content, schema.org, and AI-era search.",

@@ -19,24 +19,10 @@ head:
         },
         "headline": "IFTTT vs. Zapier vs. n8n vs. Make: Comparing Automation Platforms",
         "alternativeHeadline": "Which automation platform actually gives you your time back?",
-        "author": {
-          "@type": "Person",
-          "@id": "https://www.stephanie.codes/#person",
-          "name": "Stephanie Fuda",
-          "url": "https://www.stephanie.codes/about.html",
-          "sameAs": [
-            "https://twitter.com/stephfuda"
-          ]
-        },
-        "publisher": {
-          "@type": "Organization",
-          "@id": "https://www.stephanie.codes/#org",
-          "name": "Stephanie Fuda",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.stephanie.codes/StephanieCodes-Logo-2.png"
-          }
-        },
+        "image": "https://www.stephanie.codes/social-card.png",
+        "author": { "@id": "https://www.stephanie.codes/#person" },
+        "publisher": { "@id": "https://www.stephanie.codes/#person" },
+        "isPartOf": { "@id": "https://www.stephanie.codes/#website" },
         "datePublished": "2026-06-25T00:00:00Z",
         "dateModified": "2026-06-25T00:00:00Z",
         "description": "A practical comparison of IFTTT, Zapier, n8n, and Make for automating repetitive tasks, covering pricing, complexity, self-hosting, and which tool fits which use case.",

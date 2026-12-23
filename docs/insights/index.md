@@ -8,22 +8,16 @@ head:
       {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
+        "@id": "https://www.stephanie.codes/insights/#webpage",
         "name": "Insights",
         "description": "Thoughts on data, engineering, and technology.",
         "url": "https://www.stephanie.codes/insights/",
-        "author": {
-          "@type": "Person",
-          "name": "Stephanie Fuda",
-          "url": "https://www.stephanie.codes/"
-        },
-        "publisher": {
-          "@type": "Person",
-          "name": "Stephanie Fuda",
-          "url": "https://www.stephanie.codes/"
-        },
+        "isPartOf": { "@id": "https://www.stephanie.codes/#website" },
+        "author": { "@id": "https://www.stephanie.codes/#person" },
+        "publisher": { "@id": "https://www.stephanie.codes/#person" },
         "mainEntity": {
           "@type": "ItemList",
-          "name": "Insights Series",
+          "name": "Insights",
           "itemListElement": [
             {
               "@type": "ListItem",
@@ -40,6 +34,24 @@ head:
             {
               "@type": "ListItem",
               "position": 3,
+              "name": "Measuring Success: Analytics for GEO and AEO",
+              "url": "https://www.stephanie.codes/insights/measuring-success-analytics-for-geo-and-aeo.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Schema Markup Strategies for AI Discovery",
+              "url": "https://www.stephanie.codes/insights/schema-markup-strategies-for-ai-discovery.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Content Architecture for Conversational Search",
+              "url": "https://www.stephanie.codes/insights/content-architecture-for-conversational-search.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
               "name": "IFTTT vs. Zapier vs. n8n vs. Make: Comparing Automation Platforms",
               "url": "https://www.stephanie.codes/insights/ifttt-vs-zapier-vs-n8n-vs-make.html"
             }

@@ -1,12 +1,13 @@
 ---
 title: "Work: Open-Source Projects and Experiments"
 description: "Open-source side projects and experiments by Stephanie Fuda, built to try out new tools and ideas."
+breadcrumb: Work
 # CASE STUDIES HIDDEN until the details are ready. To bring them back:
 #   1. Swap the title and description above for these two:
 # title: "Work: Case Studies in Web Platform Architecture, Drupal Development and Performance"
 # description: "Case studies in web platform architecture, Drupal development, CMS migrations, APIs and performance, plus open-source side projects by Stephanie Fuda."
 #   2. Put these three items back at the top of itemListElement below, renumber
-#      the side projects 4 to 6, and set "name" to "Work: case studies and side projects":
+#      the side projects 4 to 8, and set "name" to "Work: case studies and side projects":
 # { "@type": "ListItem", "position": 1, "item": { "@type": "CreativeWork", "name": "Cutting server costs and technical debt for a specialty publisher", "about": "Web performance and refactoring", "author": { "@id": "https://www.stephanie.codes/#person" } } },
 # { "@type": "ListItem", "position": 2, "item": { "@type": "CreativeWork", "name": "A full-stack web platform for a financial services company", "about": "Full-stack web development and release management", "author": { "@id": "https://www.stephanie.codes/#person" } } },
 # { "@type": "ListItem", "position": 3, "item": { "@type": "CreativeWork", "name": "Drupal platforms, migrations and APIs for nonprofit and commercial clients", "about": "Drupal architecture, data migration and API development", "author": { "@id": "https://www.stephanie.codes/#person" } } },
@@ -20,15 +21,19 @@ head:
       {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
+        "@id": "https://www.stephanie.codes/projects.html#webpage",
         "name": "Work: open-source side projects",
         "url": "https://www.stephanie.codes/projects.html",
+        "isPartOf": { "@id": "https://www.stephanie.codes/#website" },
         "author": { "@id": "https://www.stephanie.codes/#person" },
         "mainEntity": {
           "@type": "ItemList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareSourceCode", "name": "Synthwave Ipsum", "codeRepository": "https://github.com/StephanieF/synthwave-lorem" } },
-            { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareSourceCode", "name": "Atari 2600 games: Donkey Kong, Pac-Man and Blackjack", "codeRepository": "https://github.com/StephanieF/Pac-Man" } },
-            { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareSourceCode", "name": "VSCode PHP through Docker", "codeRepository": "https://github.com/StephanieF/vscode-php" } }
+            { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareSourceCode", "name": "Donkey Kong (Atari 2600)", "codeRepository": "https://github.com/StephanieF/DonkeyKong", "author": { "@id": "https://www.stephanie.codes/#person" } } },
+            { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareSourceCode", "name": "Pac-Man (Atari 2600)", "codeRepository": "https://github.com/StephanieF/Pac-Man", "author": { "@id": "https://www.stephanie.codes/#person" } } },
+            { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareSourceCode", "name": "Blackjack (Atari 2600)", "codeRepository": "https://github.com/StephanieF/Blackjack", "author": { "@id": "https://www.stephanie.codes/#person" } } },
+            { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareSourceCode", "name": "Synthwave Ipsum", "codeRepository": "https://github.com/StephanieF/synthwave-lorem", "author": { "@id": "https://www.stephanie.codes/#person" } } },
+            { "@type": "ListItem", "position": 5, "item": { "@type": "SoftwareSourceCode", "name": "VSCode PHP through Docker", "codeRepository": "https://github.com/StephanieF/vscode-php", "author": { "@id": "https://www.stephanie.codes/#person" } } }
           ]
         }
       }

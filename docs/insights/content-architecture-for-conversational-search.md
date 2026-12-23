@@ -19,24 +19,10 @@ head:
         },
         "headline": "Content Architecture for Conversational Search",
         "alternativeHeadline": "Structuring content to survive being asked, not read",
-        "author": {
-          "@type": "Person",
-          "@id": "https://www.stephanie.codes/#person",
-          "name": "Stephanie Fuda",
-          "url": "https://www.stephanie.codes/about.html",
-          "sameAs": [
-            "https://twitter.com/stephfuda"
-          ]
-        },
-        "publisher": {
-          "@type": "Organization",
-          "@id": "https://www.stephanie.codes/#org",
-          "name": "Stephanie Fuda",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.stephanie.codes/StephanieCodes-Logo-2.png"
-          }
-        },
+        "image": "https://www.stephanie.codes/social-card.png",
+        "author": { "@id": "https://www.stephanie.codes/#person" },
+        "publisher": { "@id": "https://www.stephanie.codes/#person" },
+        "isPartOf": { "@id": "https://www.stephanie.codes/#website" },
         "datePublished": "2026-06-25T00:00:00Z",
         "dateModified": "2026-06-25T00:00:00Z",
         "description": "Voice assistants, AI chatbots, and conversational search interfaces don't navigate your site — they extract answers. Content built for scrolling rarely survives the trip into a chat window.",

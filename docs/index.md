@@ -33,42 +33,13 @@ head:
     - |
       {
         "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "WebPage",
-            "@id": "https://www.stephanie.codes/#webpage",
-            "url": "https://www.stephanie.codes/",
-            "name": "Drupal and WordPress Solutions Architect",
-            "isPartOf": {
-              "@id": "https://www.stephanie.codes/#website"
-            },
-            "about": {
-              "@id": "https://www.stephanie.codes/#person"
-            },
-            "mainEntity": {
-              "@id": "https://www.stephanie.codes/#person"
-            }
-          },
-          {
-            "@type": "Person",
-            "@id": "https://www.stephanie.codes/#person",
-            "name": "Stephanie Fuda",
-            "url": "https://www.stephanie.codes/",
-            "image": {
-              "@type": "ImageObject",
-              "url": "https://www.stephanie.codes/StephanieCodes-Logo-2.png",
-              "width": 200,
-              "height": 200
-            },
-            "jobTitle": ["Solutions Architect", "Technical Lead"],
-            "description": "Solutions Architect and Technical Lead with more than 25 years of experience building web platforms for nonprofit, healthcare and commercial organizations.",
-            "sameAs": [
-              "https://github.com/StephanieF",
-              "https://www.kaggle.com/stephaniefuda",
-              "https://www.linkedin.com/in/stephanie-fuda/"
-            ]
-          }
-        ]
+        "@type": "WebPage",
+        "@id": "https://www.stephanie.codes/#webpage",
+        "url": "https://www.stephanie.codes/",
+        "name": "Drupal and WordPress Solutions Architect",
+        "description": "I help nonprofits, healthcare and commercial organizations choose, build and migrate web platforms on Drupal and WordPress. More than 25 years of experience.",
+        "isPartOf": { "@id": "https://www.stephanie.codes/#website" },
+        "mainEntity": { "@id": "https://www.stephanie.codes/#person" }
       }
 ---
 

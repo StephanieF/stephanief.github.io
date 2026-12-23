@@ -1,6 +1,7 @@
 ---
 title: "Drupal and WordPress Architecture Services"
 description: "Web platform architecture and development for nonprofits, healthcare and commercial teams: Drupal and WordPress, CMS migrations, WCAG audits, APIs and analytics."
+breadcrumb: Services
 # AI-ASSISTED SERVICE HIDDEN. To bring it back, remove the comment markers around it
 # in the page content and add this as the last item in makesOffer below:
 # {
@@ -10,6 +11,7 @@ description: "Web platform architecture and development for nonprofits, healthca
 #     "name": "AI-assisted development and delivery governance",
 #     "serviceType": "AI-assisted software delivery",
 #     "description": "AI-assisted development with human code review, CI/CD approval gates and audit-ready delivery records.",
+#     "url": "https://www.stephanie.codes/services.html#ai-assisted-development-and-delivery-governance",
 #     "provider": { "@id": "https://www.stephanie.codes/#person" }
 #   }
 # }
@@ -19,51 +21,87 @@ head:
     - |
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "@id": "https://www.stephanie.codes/#person",
-        "name": "Stephanie Fuda",
-        "url": "https://www.stephanie.codes/",
-        "jobTitle": "Solutions Architect",
-        "makesOffer": [
+        "@graph": [
           {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Platform architecture and CMS migrations",
-              "serviceType": "Drupal and WordPress architecture, CMS migration",
-              "description": "Platform choice, content and data models, Drupal and WordPress builds, and migrations from older CMS versions or other platforms.",
-              "provider": { "@id": "https://www.stephanie.codes/#person" }
-            }
+            "@type": "WebPage",
+            "@id": "https://www.stephanie.codes/services.html#webpage",
+            "url": "https://www.stephanie.codes/services.html",
+            "name": "Drupal and WordPress Architecture Services",
+            "description": "Web platform architecture and development for nonprofits, healthcare and commercial teams: Drupal and WordPress, CMS migrations, WCAG audits, APIs and analytics.",
+            "isPartOf": { "@id": "https://www.stephanie.codes/#website" },
+            "about": { "@id": "https://www.stephanie.codes/#person" }
           },
           {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Accessibility audits and remediation",
-              "serviceType": "WCAG 2.2 AA audit and remediation",
-              "description": "WCAG 2.2 AA audits and fixes made in shared components and templates.",
-              "provider": { "@id": "https://www.stephanie.codes/#person" }
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Integrations and APIs",
-              "serviceType": "API development and system integration",
-              "description": "Custom APIs and integrations between a website and CRM, marketing, donation or data systems.",
-              "provider": { "@id": "https://www.stephanie.codes/#person" }
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Analytics, measurement and reporting",
-              "serviceType": "Web analytics implementation and reporting",
-              "description": "Analytics setup, database-backed dashboards, server log analysis and statistical modeling.",
-              "provider": { "@id": "https://www.stephanie.codes/#person" }
-            }
+            "@id": "https://www.stephanie.codes/#person",
+            "makesOffer": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Platform architecture and CMS migrations",
+                  "serviceType": "Drupal and WordPress architecture, CMS migration",
+                  "description": "Platform choice, content and data models, Drupal and WordPress builds, and migrations from older CMS versions or other platforms.",
+                  "url": "https://www.stephanie.codes/services.html#platform-architecture-and-cms-migrations",
+                  "provider": { "@id": "https://www.stephanie.codes/#person" }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Accessibility audits and remediation",
+                  "serviceType": "WCAG 2.2 AA audit and remediation",
+                  "description": "WCAG 2.2 AA audits and fixes made in shared components and templates.",
+                  "url": "https://www.stephanie.codes/services.html#accessibility-audits-and-remediation",
+                  "provider": { "@id": "https://www.stephanie.codes/#person" }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Integrations and APIs",
+                  "serviceType": "API development and system integration",
+                  "description": "Custom APIs and integrations between a website and CRM, marketing, donation or data systems.",
+                  "url": "https://www.stephanie.codes/services.html#integrations-and-apis",
+                  "provider": { "@id": "https://www.stephanie.codes/#person" }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Analytics, measurement and reporting",
+                  "serviceType": "Web analytics implementation and reporting",
+                  "description": "Analytics setup, database-backed dashboards, server log analysis and statistical modeling.",
+                  "url": "https://www.stephanie.codes/services.html#analytics-measurement-and-reporting",
+                  "provider": { "@id": "https://www.stephanie.codes/#person" }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Architecture review",
+                  "serviceType": "Web platform architecture review",
+                  "description": "A focused look at your platform, your plans or a proposal you've received, with written recommendations.",
+                  "url": "https://www.stephanie.codes/services.html#ways-to-work-together",
+                  "provider": { "@id": "https://www.stephanie.codes/#person" }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Agency support",
+                  "serviceType": "White-label Drupal and WordPress development",
+                  "description": "White-label architecture and Drupal or WordPress development for agencies that need senior help.",
+                  "url": "https://www.stephanie.codes/services.html#ways-to-work-together",
+                  "audience": { "@type": "BusinessAudience", "name": "Agencies" },
+                  "provider": { "@id": "https://www.stephanie.codes/#person" }
+                }
+              }
+            ]
           }
         ]
       }

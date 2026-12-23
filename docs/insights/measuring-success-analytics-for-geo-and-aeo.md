@@ -19,24 +19,10 @@ head:
         },
         "headline": "Measuring Success: Analytics for GEO and AEO",
         "alternativeHeadline": "What to track when AI overviews and answer engines are the new front page",
-        "author": {
-          "@type": "Person",
-          "@id": "https://www.stephanie.codes/#person",
-          "name": "Stephanie Fuda",
-          "url": "https://www.stephanie.codes/about.html",
-          "sameAs": [
-            "https://twitter.com/stephfuda"
-          ]
-        },
-        "publisher": {
-          "@type": "Organization",
-          "@id": "https://www.stephanie.codes/#org",
-          "name": "Stephanie Fuda",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.stephanie.codes/StephanieCodes-Logo-2.png"
-          }
-        },
+        "image": "https://www.stephanie.codes/social-card.png",
+        "author": { "@id": "https://www.stephanie.codes/#person" },
+        "publisher": { "@id": "https://www.stephanie.codes/#person" },
+        "isPartOf": { "@id": "https://www.stephanie.codes/#website" },
         "datePublished": "2026-06-25T00:00:00Z",
         "dateModified": "2026-06-25T00:00:00Z",
         "description": "Measuring GEO and AEO performance means tracking AI citations and answer-engine appearances — metrics most analytics stacks were never built to capture.",

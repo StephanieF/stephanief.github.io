@@ -1,6 +1,7 @@
 ---
 title: About Stephanie Fuda
 description: "Solutions Architect and Technical Lead with more than 25 years of experience building web platforms. See how I approach architecture, delivery, accessibility and AI."
+breadcrumb: About
 sidebar:
   - text: Elsewhere
     children:
@@ -24,39 +25,29 @@ head:
         "@context": "https://schema.org",
         "@graph": [
           {
-            "@type": "AboutPage",
+            "@type": "ProfilePage",
+            "@id": "https://www.stephanie.codes/about.html#webpage",
             "url": "https://www.stephanie.codes/about.html",
-            "name": "About — Stephanie Fuda",
+            "name": "About Stephanie Fuda",
             "description": "Profile and background of Stephanie Fuda, a Solutions Architect and Technical Lead with more than 25 years of experience building web platforms.",
-            "mainEntity": {
-              "@id": "https://www.stephanie.codes/#person"
-            }
+            "isPartOf": { "@id": "https://www.stephanie.codes/#website" },
+            "mainEntity": { "@id": "https://www.stephanie.codes/#person" }
           },
           {
-            "@type": "Person",
             "@id": "https://www.stephanie.codes/#person",
-            "name": "Stephanie Fuda",
-            "url": "https://www.stephanie.codes/",
-            "image": {
-              "@type": "ImageObject",
-              "url": "https://www.stephanie.codes/StephanieCodes-Logo-2.png",
-              "width": 200,
-              "height": 200
-            },
-            "jobTitle": ["Solutions Architect", "Technical Lead"],
-            "description": "Solutions Architect and Technical Lead with more than 25 years of experience building web platforms for nonprofit, healthcare and commercial organizations.",
             "workLocation": {
               "@type": "Place",
               "name": "Remote"
             },
-            "sameAs": [
-              "https://github.com/StephanieF",
-              "https://www.kaggle.com/stephaniefuda",
-              "https://www.linkedin.com/in/stephanie-fuda/",
-              "https://www.drupal.org/u/stephaniefuda",
-              "https://medium.com/@stephaniefuda",
-              "https://www.goodreads.com/user/show/163230124-stephanie"
-            ],
+            "worksFor": {
+              "@type": "Organization",
+              "name": "Blood Cancer United",
+              "alternateName": "The Leukemia & Lymphoma Society"
+            },
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "Southern New Hampshire University"
+            },
             "knowsAbout": [
               "Platform Architecture",
               "Drupal",
