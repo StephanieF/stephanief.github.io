@@ -82,6 +82,8 @@ I design and deliver web platforms that organizations depend on, and I do my bes
 
 Today I'm a Solutions Architect at Blood Cancer United (formerly The Leukemia & Lymphoma Society), where I was previously a Senior Drupal Application Developer. Before that I was a Senior Software Engineer at Voya Financial, and for twelve years I ran my own web development and architecture practice, building Drupal platforms for nonprofit and commercial clients. I still take on select architecture and development work, often as a senior partner to agencies.
 
+I'm also a Drupal expert and contributor. I've been part of the Drupal community for more than 16 years, I [maintain modules on Drupal.org](https://www.drupal.org/u/stephaniefuda), and I mentor new contributors.
+
 ## What I bring
 
 - **Platform architecture:** Drupal through version 11, WordPress and WooCommerce, Laravel, integrations and APIs, data migrations and data models.

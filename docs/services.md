@@ -113,7 +113,7 @@ I design and build web platforms for nonprofits, healthcare organizations and co
 
 ## Platform architecture and CMS migrations
 
-Choosing a platform, planning a rebuild, or moving off an older CMS version. I work in Drupal (through version 11), WordPress and WooCommerce, and Laravel, and I design the content and data models that the rest of the site depends on. That includes [Drupal 7 or 10 to Drupal 11 upgrades](/drupal-upgrades.html), WordPress to Drupal moves and the reverse, and custom module development. Drupal 12 was released in December 2026, and some sites may be ready for it. I can tell you whether yours is a candidate.
+Choosing a platform, planning a rebuild, or moving off an older CMS version. I work in Drupal (through version 11), WordPress and WooCommerce, and Laravel, and I design the content and data models that the rest of the site depends on. That includes [Drupal 7 or 10 to Drupal 11 upgrades](/drupal-upgrades.html), WordPress to Drupal moves and the reverse, and custom module development. I'm a Drupal expert and contributor, and I [maintain modules on Drupal.org](https://www.drupal.org/u/stephaniefuda), so you're working with someone who helps build the platform as well as build on it. Drupal 12 was released in December 2026, and some sites may be ready for it. I can tell you whether yours is a candidate.
 
 **How I make it hold up:** I write down each architecture decision with the reason behind it, and I plan the content migration with test runs before launch day.
 
