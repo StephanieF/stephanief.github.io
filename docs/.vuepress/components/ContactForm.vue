@@ -2,7 +2,7 @@
 // Contact form for /contact.html.
 // Posts to /api/contact, a Cloudflare Worker (workers/contact/) that checks
 // the Turnstile token and then saves the message to ClickUp.
-import { onBeforeUnmount, onMounted, ref } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 
 // Turnstile site keys are public. On localhost, Cloudflare's test key
 // always passes, so the form can be tried with `npm run dev`.
@@ -16,7 +16,8 @@ const topics = [
   { value: 'other', label: 'Something else' },
 ]
 
-const form = ref({ topic: '', name: '', email: '', organization: '', message: '' })
+const form = ref({ topic: '', name: '', email: '', organization: '', phone: '', callTime: '', message: '' })
+const wantsCall = computed(() => form.value.phone.trim() !== '')
 const state = ref('idle') // idle | sending | sent | error
 const errorMessage = ref('')
 const widgetEl = ref(null)
@@ -73,7 +74,12 @@ async function submit() {
     const response = await fetch('/api/contact', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ ...form.value, token }),
+      body: JSON.stringify({
+        ...form.value,
+        // Hidden without a phone number, so don't send a leftover value.
+        callTime: wantsCall.value ? form.value.callTime : '',
+        token,
+      }),
     })
     const result = await response.json().catch(() => null)
     if (!response.ok || !result?.success) throw new Error(result?.error || response.status)
@@ -96,7 +102,7 @@ async function submit() {
   <div class="contact-form">
     <div v-if="state === 'sent'" class="contact-form__done" role="status">
       <p class="contact-form__done-title">Thanks for getting in touch.</p>
-      <p>Your message is on its way. I’ll reply by email.</p>
+      <p>Your message is on its way. I’ll {{ wantsCall ? 'call you or reply by email' : 'reply by email' }}.</p>
     </div>
 
     <form v-else @submit.prevent="submit">
@@ -116,6 +122,16 @@ async function submit() {
 
       <label for="cf-organization">Organization <span class="contact-form__optional">(optional)</span></label>
       <input id="cf-organization" v-model="form.organization" type="text" autocomplete="organization" maxlength="200">
+
+      <label for="cf-phone">Phone <span class="contact-form__optional">(optional)</span></label>
+      <p id="cf-phone-hint" class="contact-form__hint">Leave a number if you’d like me to call you.</p>
+      <input id="cf-phone" v-model="form.phone" type="tel" autocomplete="tel" maxlength="50" aria-describedby="cf-phone-hint">
+
+      <template v-if="wantsCall">
+        <label for="cf-call-time">Best time to call <span class="contact-form__optional">(optional)</span></label>
+        <p id="cf-call-time-hint" class="contact-form__hint">Please include your time zone, like “weekday mornings, Eastern”.</p>
+        <input id="cf-call-time" v-model="form.callTime" type="text" maxlength="200" aria-describedby="cf-call-time-hint">
+      </template>
 
       <label for="cf-message">Message</label>
       <textarea id="cf-message" v-model="form.message" rows="7" maxlength="5000" required></textarea>
@@ -153,6 +169,12 @@ label:first-child {
 
 .contact-form__optional {
   font-weight: 400;
+  color: var(--vp-c-text-mute);
+}
+
+.contact-form__hint {
+  margin: 0 0 0.35rem;
+  font-size: 0.9rem;
   color: var(--vp-c-text-mute);
 }
 

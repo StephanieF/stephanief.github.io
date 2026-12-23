@@ -6,7 +6,8 @@
  * 3. Creates a task in the ClickUp list. The task is left unassigned on
  *    purpose: a ClickUp automation assigns it, and that assignment is what
  *    sends the notification (ClickUp doesn't notify you of your own actions,
- *    and this Worker acts as you).
+ *    and this Worker acts as you). If ClickUp refuses the custom fields, the
+ *    task is saved without them; the description has all the details.
  *
  * Secrets: TURNSTILE_SECRET, CLICKUP_TOKEN
  * Vars:    TURNSTILE_HOSTNAMES, CLICKUP_LIST_ID (see wrangler.toml)
@@ -24,6 +25,13 @@ const TOPICS = {
   role: '2ac0f1b6-bbe3-4db2-94a0-2cb4ab8b17dd', // Hiring for an architecture or technical leadership role
   project: '88c0c5d1-3629-4de1-b8da-70d0c1bdd63a', // A project or agency partnership
   other: '359bd659-e260-47a8-8e31-6c8fbb20989e', // Something else
+}
+
+// The same choices in words, for the task description
+const TOPIC_LABELS = {
+  role: 'Hiring for an architecture or technical leadership role',
+  project: 'A project or agency partnership',
+  other: 'Something else',
 }
 
 const MAX_BODY_BYTES = 20_000
@@ -56,6 +64,8 @@ export default {
     const name = clean(body.name, 200)
     const email = clean(body.email, 254)
     const organization = clean(body.organization, 200)
+    const phone = clean(body.phone, 50)
+    const callTime = clean(body.callTime, 200)
     const topic = TOPICS[body.topic]
     const message = clean(body.message, 5000, true)
 
@@ -71,8 +81,12 @@ export default {
       description: [
         message,
         '',
+        `What can I help with? ${TOPIC_LABELS[body.topic]}`,
         `Email: ${email}`,
         `Organization: ${organization || '-'}`,
+        // Kept out of custom fields: ClickUp's free plan caps how often those can be set.
+        `Phone: ${phone || '-'}`,
+        `Best time to call: ${callTime || '-'}`,
         '',
         'Sent from the Contact page on www.stephanie.codes',
       ].join('\n'),
@@ -83,32 +97,39 @@ export default {
       ],
     }
 
-    let response
     try {
-      response = await fetch(
-        `https://api.clickup.com/api/v2/list/${env.CLICKUP_LIST_ID}/task`,
-        {
-          method: 'POST',
-          headers: {
-            Authorization: env.CLICKUP_TOKEN,
-            'Content-Type': 'application/json',
-          },
-          body: JSON.stringify(task),
-          signal: AbortSignal.timeout(10_000),
-        },
-      )
+      let response = await createTask(task, env)
+      if (!response.ok) {
+        // ClickUp's free plan has a lifetime cap on custom field uses. Once
+        // it's reached, tasks that set them can be refused, so save the
+        // message without them rather than lose it.
+        console.error('ClickUp returned', response.status, await response.text(), '- retrying without custom fields')
+        const { custom_fields, ...plainTask } = task
+        response = await createTask(plainTask, env)
+      }
+      if (!response.ok) {
+        console.error('ClickUp returned', response.status, await response.text())
+        return json({ error: 'Could not save the message' }, 502)
+      }
     } catch (err) {
       console.error('ClickUp request failed:', err)
       return json({ error: 'Could not save the message' }, 502)
     }
 
-    if (!response.ok) {
-      console.error('ClickUp returned', response.status, await response.text())
-      return json({ error: 'Could not save the message' }, 502)
-    }
-
     return json({ success: true })
   },
+}
+
+function createTask(task, env) {
+  return fetch(`https://api.clickup.com/api/v2/list/${env.CLICKUP_LIST_ID}/task`, {
+    method: 'POST',
+    headers: {
+      Authorization: env.CLICKUP_TOKEN,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify(task),
+    signal: AbortSignal.timeout(10_000),
+  })
 }
 
 async function verifyTurnstile(token, request, env) {
