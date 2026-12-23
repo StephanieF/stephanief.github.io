@@ -6,6 +6,9 @@ description: "Measuring GEO and AEO performance means tracking AI citations and 
 tags: ["analytics","GEO","AEO","measurement","SEO"]
 canonical_url: "https://www.stephanie.codes/insights/measuring-success-analytics-for-geo-and-aeo.html"
 head:
+  # Unfinished, so hidden from search and the sitemap. Delete this tag when it's done.
+  - - meta
+    - { name: "robots", content: "noindex" }
   - - script
     - { type: "application/ld+json" }
     - |

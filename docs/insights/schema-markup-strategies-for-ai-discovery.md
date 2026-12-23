@@ -6,6 +6,9 @@ description: "AI systems don't infer your business from a webpage — they read 
 tags: ["schema.org","JSON-LD","structured data","GEO","AEO"]
 canonical_url: "https://www.stephanie.codes/insights/schema-markup-strategies-for-ai-discovery.html"
 head:
+  # Unfinished, so hidden from search and the sitemap. Delete this tag when it's done.
+  - - meta
+    - { name: "robots", content: "noindex" }
   - - script
     - { type: "application/ld+json" }
     - |

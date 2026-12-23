@@ -6,6 +6,9 @@ description: "How to implement GEO in a way that aligns with structured content,
 tags: ["GEO","structured content","schema.org","AI","SEO"]
 canonical_url: "https://www.stephanie.codes/insights/technical-implementation-of-geo-strategies.html"
 head:
+  # Unfinished, so hidden from search and the sitemap. Delete this tag when it's done.
+  - - meta
+    - { name: "robots", content: "noindex" }
   - - script
     - { type: "application/ld+json" }
     - |

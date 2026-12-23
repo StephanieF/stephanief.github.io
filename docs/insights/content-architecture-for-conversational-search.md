@@ -6,6 +6,9 @@ description: "Voice assistants, AI chatbots, and conversational search interface
 tags: ["content architecture","conversational search","GEO","AEO","structured content"]
 canonical_url: "https://www.stephanie.codes/insights/content-architecture-for-conversational-search.html"
 head:
+  # Unfinished, so hidden from search and the sitemap. Delete this tag when it's done.
+  - - meta
+    - { name: "robots", content: "noindex" }
   - - script
     - { type: "application/ld+json" }
     - |
