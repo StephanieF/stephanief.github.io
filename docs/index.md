@@ -54,4 +54,4 @@ For more than 25 years I've built web platforms for nonprofit, healthcare and co
 
 **Hiring for an architecture or technical leadership role?** I bring platform judgment, delivery leadership and a habit of writing decisions down. [Get in touch](/contact.html) or [read about my background](/about.html).
 
-**Need an architect for a project, or a senior partner for your agency?** I take on architecture reviews, platform migration planning, and white-label architecture and Drupal or WordPress development for agencies. [Start a conversation](/contact.html).
+**Need an architect for a project, or a senior partner for your agency?** I take on architecture reviews, platform migration planning, and white-label architecture and Drupal or WordPress development for agencies. If your site is still on Drupal 10, see [how I run Drupal upgrades](/drupal-upgrades.html), or [start a conversation](/contact.html).
