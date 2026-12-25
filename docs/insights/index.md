@@ -40,18 +40,12 @@ head:
             {
               "@type": "ListItem",
               "position": 4,
-              "name": "Schema Markup Strategies for AI Discovery",
-              "url": "https://www.stephanie.codes/insights/schema-markup-strategies-for-ai-discovery.html"
-            },
-            {
-              "@type": "ListItem",
-              "position": 5,
               "name": "Content Architecture for Conversational Search",
               "url": "https://www.stephanie.codes/insights/content-architecture-for-conversational-search.html"
             },
             {
               "@type": "ListItem",
-              "position": 6,
+              "position": 5,
               "name": "IFTTT vs. Zapier vs. n8n vs. Make: Comparing Automation Platforms",
               "url": "https://www.stephanie.codes/insights/ifttt-vs-zapier-vs-n8n-vs-make.html"
             }
@@ -70,7 +64,7 @@ As AI-powered search and conversational interfaces reshape how users discover co
 - Part 1: [Why Structured Content Is the New Foundation for AI, SEO, and User Experience](/insights/why-structured-content-is-the-new-foundation-for-ai-seo-and-user-experience.html)
 - Part 2: [Technical Implementation of GEO Strategies](/insights/technical-implementation-of-geo-strategies.html)
 - Part 3: [Measuring Success: Analytics for GEO and AEO](/insights/measuring-success-analytics-for-geo-and-aeo.html)
-- Part 4: [Schema Markup Strategies for AI Discovery](/insights/schema-markup-strategies-for-ai-discovery.html)
+- Part 4: [Structured data in the age of AI: what's changed](https://citedby.agency/insights/structured-data-ai/) (on CitedBy)
 - Part 5: [Content Architecture for Conversational Search](/insights/content-architecture-for-conversational-search.html)
 
 
