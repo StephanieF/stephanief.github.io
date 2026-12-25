@@ -12,3 +12,6 @@ docs/.vuepress/dist/
 
 # Wrangler local cache (Cloudflare Worker in workers/)
 .wrangler/
+
+# Local working notes
+drafts/
