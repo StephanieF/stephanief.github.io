@@ -94,9 +94,10 @@ Use `npm run dev`, or serve the `dist` folder over HTTP.
 │   │   ├── components/       # ContactForm.vue: the Contact page form, with Cloudflare Turnstile
 │   │   ├── public/           # Static files copied as-is (logo, favicons, robots.txt, CNAME,
 │   │   │                     #   consulting.html, which redirects the old page to services.html)
-│   │   └── styles/           # Theme style overrides (index.scss)
+│   │   └── styles/           # Theme style overrides (index.scss) and settings (palette.scss)
 │   ├── index.md              # Home page
 │   ├── services.md           # Services page
+│   ├── drupal-upgrades.md    # Drupal upgrade service page
 │   ├── projects.md           # Work page: open-source side projects
 │   ├── about.md              # About page
 │   ├── contact.md            # Contact page
@@ -115,6 +116,7 @@ Use `npm run dev`, or serve the `dist` folder over HTTP.
 
 - **[Home](https://www.stephanie.codes)** - Introduction to my expertise and services
 - **[Services](https://www.stephanie.codes/services.html)** - Services and ways to work together
+- **[Drupal Upgrades](https://www.stephanie.codes/drupal-upgrades.html)** - Upgrades from Drupal 7 and 10 to Drupal 11, and to Drupal 12 for sites that are ready
 - **[Work](https://www.stephanie.codes/projects.html)** - Open-source side projects
 - **[Insights](https://www.stephanie.codes/insights/)** - Technical writing on structured content, AI search, and automation
 - **[About](https://www.stephanie.codes/about.html)** - Professional background
