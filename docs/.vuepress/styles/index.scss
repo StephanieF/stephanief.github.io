@@ -27,3 +27,24 @@
   display: inline-block;
   margin-left: 0.25rem;
 }
+
+// Published and updated dates under an article's title
+.article-dates {
+  margin-top: 0;
+  opacity: 0.8;
+  font-size: 0.95rem;
+}
+
+// APA reference list: no bullets, hanging indent
+.article-references {
+  padding-left: 0;
+  list-style: none;
+
+  li {
+    margin-bottom: 0.75rem;
+    padding-left: 2em;
+    text-indent: -2em;
+    overflow-wrap: anywhere;
+    scroll-margin-top: 5rem; // keep the entry clear of the fixed menu
+  }
+}
